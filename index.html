@@ -1,200 +1,119 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <title>Doug Martin – Resume</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <style>
-    * {
-      box-sizing: border-box;
-    }
-
-    body {
-      margin: 0;
-      padding: 0;
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      background-color: #f5f5f5;
-      color: #222;
-      line-height: 1.6;
-    }
-
-    .page {
-      max-width: 900px;
-      margin: 40px auto;
-      padding: 32px;
-      background: #ffffff;
-      border-radius: 8px;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.08);
-    }
-
-    header {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      gap: 16px;
-      border-bottom: 1px solid #ddd;
-      padding-bottom: 16px;
-      margin-bottom: 24px;
-    }
-
-    .name-block h1 {
-      margin: 0;
-      font-size: 2rem;
-      letter-spacing: 0.03em;
-    }
-
-    .name-block h2 {
-      margin: 4px 0 0;
-      font-size: 1rem;
-      font-weight: 500;
-      color: #555;
-    }
-
-    .contact {
-      font-size: 0.95rem;
-      text-align: right;
-    }
-
-    .contact div {
-      margin-bottom: 2px;
-    }
-
-    .contact a {
-      color: #0066cc;
-      text-decoration: none;
-    }
-
-    .contact a:hover {
-      text-decoration: underline;
-    }
-
-    h3 {
-      margin-top: 0;
-      margin-bottom: 8px;
-      font-size: 1.1rem;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: #444;
-    }
-
-    section {
-      margin-bottom: 24px;
-    }
-
-    .summary p {
-      margin: 0 0 8px;
-    }
-
-    .job {
-      margin-bottom: 16px;
-    }
-
-    .job-header {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      gap: 6px;
-      margin-bottom: 4px;
-    }
-
-    .job-title {
-      font-size: 1.2rem;
-      font-weight: 600;
-    }
-
-    .job-meta {
-      font-size: 0.9rem;
-      color: #555;
-    }
-
-    .company {
-      font-size: 1.5rem;
-      font-weight: 500;
-    }
-
-    ul {
-      margin: 6px 0 0 18px;
-      padding: 0;
-    }
-
-    li {
-      margin-bottom: 4px;
-    }
-
-    @media (max-width: 600px) {
-      header {
-        flex-direction: column;
-        align-items: flex-start;
-      }
-      .contact {
-        text-align: left;
-      }
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Douglas Martin - Resume</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #1a1a1a; max-width: 850px; margin: 40px auto; padding: 0 20px; }
+        header { border-bottom: 3px solid #222; padding-bottom: 15px; margin-bottom: 25px; }
+        h1 { margin: 0; font-size: 32px; letter-spacing: -0.5px; }
+        .subtitle { font-size: 20px; color: #444; font-weight: 600; margin-bottom: 10px; }
+        .contact { font-size: 14px; color: #555; }
+        section { margin-bottom: 30px; }
+        h2 { font-size: 18px; text-transform: uppercase; border-bottom: 1px solid #ddd; padding-bottom: 5px; margin-bottom: 15px; color: #222; }
+        .exp-item { margin-bottom: 25px; }
+        .exp-header { display: flex; justify-content: space-between; align-items: baseline; font-weight: bold; font-size: 16px; }
+        .exp-location { font-weight: normal; font-style: italic; color: #666; margin-bottom: 8px; }
+        ul { margin: 10px 0; padding-left: 20px; }
+        li { margin-bottom: 8px; }
+        .skills-group { margin-bottom: 12px; }
+        .skills-group strong { color: #333; }
+    </style>
 </head>
 <body>
-  <div class="page">
+
     <header>
-      <div class="name-block">
-        <h1>Doug Martin</h1>
-      </div>
-      <div class="contact">
-        <div>🌎 Las Vegas, Nevada</div>
-        <div>🌐 <a href="https://www.linkedin.com/in/dougrm/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
-        <div>✉️ <a href="mailto:doug@dougmartin.me">doug@dougmartin.me</a></div>
-      </div>
+        <h1>Douglas Martin</h1>
+        <div class="subtitle">Engineering Leader</div>
+        <div class="contact">
+            Las Vegas, NV | doug@dougmartin.me | <a href="https://www.linkedin.com/in/dougrm">LinkedIn</a> | <a href="https://github.com/notdoug">GitHub</a>
+        </div>
     </header>
 
-    <main>
+    <section>
+        <h2>Profile</h2>
+        <p>Engineering leader and operations specialist with over 20 years of experience building cross-functional teams and improving the systems that support them. Proven track record of guiding organizations through high-stakes transitions, including acquisitions and leadership changes, while maintaining delivery momentum and team stability. Strong focus on building durable engineering organizations through thoughtful hiring, mentorship, and clear operational processes that support long-term retention and sustained product quality.</p>
+    </section>
 
-<section class="resume-section">
-        <h2>Professional Experience</h2>
-    
-        <article class="job">
-          <h3>Harvest (getharvest.com) — Remote <span class="job-dates">(2013–2025)</span></h3>
-          <h4>Engineering Manager <span class="job-dates">(2015–2025)</span></h4>
-          <ul>
-            <li>Led a 10-person cross-functional engineering team across frontend, backend, mobile, and QA, including responsibility for hiring, onboarding, mentoring, and career development.</li>
-            <li>Oversaw the engineering team through multiple leadership transitions including an acquisition, stepping into VP-level decision-making and business continuity planning while maintaining delivery momentum.</li>
-            <li>Collaborated with peers to propose, define, and roll out company-wide development processes (Agile, Waterfall) and tooling (JIRA, Trello, Basecamp), including workflow design, tool adoption, and continuous process refinement across Engineering, Product, and QA.</li>
-            <li>Designed and shipped several automation initiatives including a full end to end test suite (initially Puppeteer and later Playwright), standing up a mobile test suite (Detox and later Appium) with device farm integration, and a Runscope-based API test suite. Scaled automated coverage to 1,000+ tests with a 95%+ pass rate and low false-positive rate.</li>
-            <li>Formed a bug response team to focus on production defects, maintenance, and quality improvements, taking the organizational backlog of 900+ bugs below 50 within 18 months.</li>
-            <li>Helped guide large scale projects such as a React Native migration effort for the mobile platform, and a Unified App initiative to reduce concurrent codebases and reduce engineering overhead and complexity.</li>
-            <li>Acted as a key stakeholder in cross-collaboration projects such as a company rebrand launch, as well as customer feedback–driven projects like custom and bulk reporting updates, utilizing user feedback loops to direct development.</li>
-          </ul>
-    
-          <h4>Escalated Support: Team Founder <span class="job-dates">(2013–2015)</span></h4>
-          <ul>
-            <li>Formed the Escalated Support team to triage and document complex product and customer issues alongside frontline support and QA teams. Recruited and trained new team members internally to scale the team.</li>
-            <li>Built escalation workflows, SLAs, documentation standards, and collaboration models across Support, Product, and Engineering.</li>
-            <li>Launched a company-wide changelog program to increase transparency into product changes and bug fixes, and ensure cross-team alignment on internal and external communication.</li>
-          </ul>
-        </article>
-    
-        <article class="job">
-          <h3>Frost Electric Company — Aurora, IL <span class="job-dates">(2002–2013)</span></h3>
-    
-          <h4>Business Operations Manager <span class="job-dates">(2005–2013)</span></h4>
-          <ul>
-            <li>Served in a senior leadership role overseeing day-to-day business and field operations within a union electrical contracting environment.</li>
-            <li>Scaled the company from ~10 to 50+ employees, including field workers and office staff.</li>
-            <li>Managed staffing, scheduling, purchasing, vendor relationships, and operational workflows to improve efficiency and profitability.</li>
-            <li>Oversaw inventory control, payroll, tax reporting, and AR/AP, ensuring accuracy and regulatory compliance.</li>
-            <li>Led budgeting, forecasting, and performance tracking to support sustained growth.</li>
-          </ul>
-    
-          <h4>Project Manager &amp; Estimator <span class="job-dates">(2002–2005)</span></h4>
-          <ul>
-            <li>Managed end-to-end construction projects, coordinating subcontractors, materials, schedules, and scope to deliver work safely, on-time, and within budget.</li>
-            <li>Prepared bids, estimates, and takeoffs based on plans, labor requirements, and material pricing.</li>
-            <li>Maintained client relationships, contracts, and change orders, managing cost exposure and project risk.</li>
-            <li>Supported field quality control and safety compliance across job sites.</li>
-          </ul>
-        </article>
-      </section>
-    
-        </section>
-    </main>
-  </div>
+    <section>
+        <h2>Experience</h2>
+
+        <div class="exp-item">
+            <div class="exp-header">
+                <span>Engineering Manager at Harvest (getharvest.com)</span>
+                <span>Jan 2015 - Sept 2025</span>
+            </div>
+            <ul>
+                <li><strong>Multi-Disciplinary Leadership:</strong> Led a cross-functional engineering team encompassing frontend, backend, mobile, and QA departments. Managed the full talent lifecycle, including strategic hiring, onboarding, and career development.</li>
+                <li><strong>Organizational Transition Management:</strong> Steered the engineering organization through multiple leadership transitions and a corporate acquisition. Assumed high-level decision-making responsibilities and executed business continuity planning to maintain delivery momentum.</li>
+                <li><strong>Process & Workflow Architecture:</strong> Partnered with stakeholders to define and implement company-wide development methodologies. Designed and refined operational workflows to align Engineering, Product, and QA teams.</li>
+                <li><strong>Quality Engineering & Automation:</strong> Architected and deployed comprehensive end-to-end, mobile, and API testing frameworks. Scaled automated coverage significantly while maintaining a high pass rate and reducing false positives through device farm integration.</li>
+                <li><strong>Technical Debt & Defect Mitigation:</strong> Established a dedicated bug response team focused on production stability and maintenance. Successfully reduced a substantial organizational backlog by over 90% within an 18-month period.</li>
+                <li><strong>Large-Scale Technical Migrations:</strong> Guided complex, long-term projects, including a complete mobile platform migration and a unified application initiative to streamline the codebase and improve user experience.</li>
+            </ul>
+        </div>
+
+        <div class="exp-item">
+            <div class="exp-header">
+                <span>Team Founder, Escalated Support at Harvest (getharvest.com)</span>
+                <span>Mar 2013 - Jan 2015</span>
+            </div>
+            <ul>
+                <li><strong>Departmental Architecture:</strong> Conceptualized and established the Escalated Support department to bridge the gap between frontline customer service and core engineering teams.</li>
+                <li><strong>Workflow Optimization:</strong> Designed and implemented standardized escalation protocols, internal service level agreements (SLAs), and documentation requirements to improve resolution efficiency.</li>
+                <li><strong>Cross-Functional Triage:</strong> Managed the technical triage process for complex product issues, identifying high-priority defects and coordinating with engineering for rapid mitigation.</li>
+                <li><strong>Organizational Transparency:</strong> Launched and maintained company-wide communication channels, including technical change-logs, to provide visibility into product updates and systemic fixes.</li>
+                <li><strong>Knowledge Management:</strong> Developed comprehensive internal resources and training materials to empower support staff and reduce the frequency of recurring technical inquiries.</li>
+            </ul>
+        </div>
+
+        <div class="exp-item">
+            <div class="exp-header">
+                <span>Business Operations Manager at Frost Electric</span>
+                <span>Jan 2005 - Mar 2013</span>
+            </div>
+            <ul>
+                <li><strong>Organizational Scaling:</strong> Directed day-to-day business and field operations, scaling the workforce from a small core team to over 50 employees across office and field environments.</li>
+                <li><strong>Fiscal Management & Oversight:</strong> Exercised full responsibility for financial operations, including budgeting, forecasting, and performance tracking to ensure sustained profitability and growth.</li>
+                <li><strong>Operational Infrastructure:</strong> Managed end-to-end business workflows, encompassing staffing, scheduling, and procurement while optimizing vendor relationships to enhance efficiency.</li>
+                <li><strong>Compliance & Administration:</strong> Oversaw critical administrative functions including payroll, tax reporting, and regulatory compliance, ensuring accuracy across all internal accounting and inventory controls.</li>
+                <li><strong>Strategic Leadership:</strong> Served in a senior leadership capacity to align field execution with corporate objectives, maintaining operational stability in a complex union environment.</li>
+            </ul>
+        </div>
+
+        <div class="exp-item">
+            <div class="exp-header">
+                <span>Project Manager & Estimator at Frost Electric</span>
+                <span>Jan 2002 - Jan 2005</span>
+            </div>
+            <ul>
+                <li><strong>End-to-End Project Lifecycle:</strong> Spearheaded construction projects from inception to completion, coordinating subcontractors, materials, and schedules to deliver results on time and within budget.</li>
+                <li><strong>Bid Development & Analysis:</strong> Prepared comprehensive project estimates and competitive bids based on detailed technical plans, labor requirements, and material market pricing.</li>
+                <li><strong>Risk & Contract Management:</strong> Maintained client relationships and managed contract negotiations, including change orders and cost exposure, to mitigate project risk.</li>
+                <li><strong>Field Quality & Safety:</strong> Supported on-site quality control initiatives and safety compliance standards to ensure all project deliverables met industry and regulatory requirements.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section>
+        <h2>Skills</h2>
+        <div class="skills-group"><strong>Leadership & Strategy:</strong> Engineering Management, Cross-Functional Team Leadership, Merger and Acquisition Integration, Change Management, Strategic Planning, Mentorship and Coaching, Stakeholder Management</div>
+        <div class="skills-group"><strong>Operations & Finance:</strong> Business Continuity Planning, Profit and Loss Management, Vendor Relations and Procurement, Resource Allocation, Budgeting and Forecasting, Process Architecture</div>
+        <div class="skills-group"><strong>Product & Delivery:</strong> Software Development Life Cycle Optimization, Agile, Scrum, Waterfall, Quality Engineering, Release Management, Technical Triage, Project Estimation, Risk Mitigation</div>
+        <div class="skills-group"><strong>Software & Testing:</strong> JavaScript, Playwright, Puppeteer, Selenium, Detox, Appium, Runscope, TestRail, Postman, SauceLabs, BrowserStack, API Testing, End-to-End Testing</div>
+        <div class="skills-group"><strong>Infrastructure & DevOps:</strong> Containerization, Docker, CI/CD, CircleCI, Jenkins, GitHub Actions, Buildkite, Monitoring and Observability, Sentry, New Relic, Datadog, BugSnag</div>
+        <div class="skills-group"><strong>Tools & Platforms:</strong> JIRA, Trello, Basecamp, Zendesk, GitHub, TestFlight.</div>
+        <div class="skills-group"><strong>Systems & Physical Infrastructure:</strong> LAN/WAN/VPN Networking, Wi-Fi Design, Switching and Routing, Low-Voltage Systems, Structured Cabling, Smart Home Automation</div>
+    </section>
+
+    <section>
+        <h2>Education</h2>
+        <ul>
+            <li>Associate of Science: Waubonsee Community College</li>
+            <li>Full Stack Javascript TechDegree: Treehouse</li>
+        </ul>
+    </section>
+
 </body>
 </html>
